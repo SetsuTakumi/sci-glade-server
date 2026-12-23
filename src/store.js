@@ -170,7 +170,7 @@ function listReminders() {
 }
 
 // Economy
-const STARTING_BALANCE = 28075;
+const STARTING_BALANCE = 36521;
 
 function getWallet(guildId, userId) {
   const s = ensureLoaded();
